@@ -10,7 +10,7 @@ import (
 	"golang.org/x/oauth2/jwt"
 )
 
-func ExampleJWTConfig() {
+func ExampleConfig() {
 	ctx := context.Background()
 	conf := &jwt.Config{
 		Email: "xxx@developer.com",
@@ -22,7 +22,7 @@ func ExampleJWTConfig() {
 		//    $ openssl pkcs12 -in key.p12 -out key.pem -nodes
 		//
 		// It only supports PEM containers with no passphrase.
-		PrivateKey: []byte("-----BEGIN RSA PRIVATE KEY-----..."),
+		PrivateKey: []byte("--- NON-PRODUCTION DUMMY KEY ---"),
 		Subject:    "user@example.com",
 		TokenURL:   "https://provider.com/o/oauth2/token",
 	}

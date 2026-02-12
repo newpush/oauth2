@@ -102,7 +102,7 @@ func Example_serviceAccount() {
 		//
 		// The field only supports PEM containers with no passphrase.
 		// The openssl command will convert p12 keys to passphrase-less PEM containers.
-		PrivateKey: []byte("-----BEGIN RSA PRIVATE KEY-----..."),
+		PrivateKey: []byte("--- NON-PRODUCTION DUMMY KEY ---"),
 		Scopes: []string{
 			"https://www.googleapis.com/auth/bigquery",
 			"https://www.googleapis.com/auth/blogger",

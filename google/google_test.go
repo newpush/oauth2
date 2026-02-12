@@ -13,7 +13,7 @@ var webJSONKey = []byte(`
 {
     "web": {
         "auth_uri": "https://google.com/o/oauth2/auth",
-        "client_secret": "3Oknc4jS_wA2r9i",
+        "client_secret": "NOT_A_REAL_SECRET",
         "token_uri": "https://google.com/o/oauth2/token",
         "client_email": "222-nprqovg5k43uum874cs9osjt2koe97g8@developer.gserviceaccount.com",
         "redirect_uris": ["https://www.example.com/oauth2callback"],
@@ -56,7 +56,7 @@ func TestConfigFromJSON(t *testing.T) {
 	if got, want := conf.ClientID, "222-nprqovg5k43uum874cs9osjt2koe97g8.apps.googleusercontent.com"; got != want {
 		t.Errorf("ClientID = %q; want %q", got, want)
 	}
-	if got, want := conf.ClientSecret, "3Oknc4jS_wA2r9i"; got != want {
+	if got, want := conf.ClientSecret, "NOT_A_REAL_SECRET"; got != want {
 		t.Errorf("ClientSecret = %q; want %q", got, want)
 	}
 	if got, want := conf.RedirectURL, "https://www.example.com/oauth2callback"; got != want {
