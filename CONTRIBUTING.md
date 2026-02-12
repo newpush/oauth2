@@ -22,5 +22,16 @@ The gophers there will answer or ask you to file an issue if you've tripped over
 Please read the [Contribution Guidelines](https://golang.org/doc/contribute.html)
 before sending patches.
 
+## Security
+
+**CRITICAL: Do not commit real secrets or private keys to the repository.**
+
+When writing tests that require RSA keys or other credentials:
+- Generate ephemeral keys at runtime using `rsa.GenerateKey`.
+- Use clearly invalid placeholders for credential strings.
+- Never include actual `.pem`, `.key`, or service account JSON files in test fixtures.
+
+If you accidentally commit a secret, it must be considered compromised. Rotate the secret immediately and report the incident.
+
 Unless otherwise noted, the Go source files are distributed under
 the BSD-style license found in the LICENSE file.
